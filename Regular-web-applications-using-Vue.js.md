@@ -22,3 +22,25 @@ export default {
 **Image (png/jpg/gif/svg)**
 
 We inline images whose size is smaller than 1kb, the others will be dumped into the dist directory.
+
+**ESLint**
+
+You can lint your JS code! with `--lint` option or define it in `vbuild.js`:
+
+```js
+export default {
+  lint: true
+}
+```
+
+if you want to add some custom ESLint rules:
+
+```js
+export default {
+  eslint: {
+    rules: {semi: [2, 'always']}
+  }
+}
+```
+
+Remember, it extends the base config [eslint-config-xo-space](https://github.com/sindresorhus/eslint-config-xo-space)
