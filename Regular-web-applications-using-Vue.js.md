@@ -1,12 +1,10 @@
-**ES6:**
+## ES6
 
 You can you full featured ES2015+ in your app, if you need some polyfill, just `import 'babel-polyfill'` without installing it.
 
-**PostCSS:**
+## PostCSS
 
-We use PostCSS with [cssnext](http://cssnext.io/) plugin, feel free to add more to or override the plugins section:
-
-`vbuild.js`
+We use PostCSS with [cssnext](http://cssnext.io/) plugin, feel free to add more to or override the plugins section in `vbuild.js`:
 
 ```js
 export default {
@@ -19,11 +17,11 @@ export default {
 }
 ```
 
-**Image (png/jpg/gif/svg)**
+## Image (png/jpg/gif/svg)
 
 We inline images whose size is smaller than 1kb, the others will be dumped into the dist directory.
 
-**ESLint**
+## ESLint
 
 You can lint your JS code! with `--lint` option or define it in `vbuild.js`:
 
@@ -33,7 +31,7 @@ export default {
 }
 ```
 
-if you want to add some custom ESLint rules:
+If you want to add some custom ESLint rules:
 
 ```js
 export default {
