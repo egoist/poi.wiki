@@ -1,3 +1,5 @@
+**Our aim is to develop Electron app with hot reloading enabled.**
+
 First, update your Electron app entry `main.js` to:
 
 ```js
