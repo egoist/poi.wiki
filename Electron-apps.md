@@ -12,7 +12,7 @@ if (process.env.NODE_ENV === 'development') {
 ...
 ```
 
-The create an `index.dev.html`:
+Then create an `index.dev.html`:
 
 ```html
 <!DOCTYPE html>
