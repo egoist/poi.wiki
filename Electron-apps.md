@@ -39,3 +39,19 @@ $ NODE_ENV=development electron main.js
 ```
 
 Or you can use [concurrently](https://github.com/kimmobrunfeldt/concurrently) to run these two commands in the same tab.
+
+-
+
+**External modules:**
+
+You don't want to bundle some modules together with your app, use `externals` to exclude:
+
+vbuild.js:
+
+```js
+export default {
+  webpack(config) {
+    config.externals = ['github', 'mysql']
+  }
+}
+```
