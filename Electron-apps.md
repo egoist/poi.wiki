@@ -74,7 +74,9 @@ vbuild.js:
 ```js
 export default {
   webpack(config) {
-    config.externals = ['github', 'mysql']
+    config.externals = {
+      mysql: 'commonjs mysql'
+    }
   }
 }
 ```
