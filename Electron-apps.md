@@ -1,5 +1,7 @@
 **Our aim is to develop Electron app with hot reloading enabled.**
 
+### Steps
+
 First, update your Electron app entry `main.js` to:
 
 ```js
@@ -35,11 +37,29 @@ Finally:
 $ vbuild --dev --entry ./path/to/vue/app/entry
 
 # tab b
+$ npm install -g electron-prebuilt # if you don't have electron in your path
 $ NODE_ENV=development electron main.js
 ```
 
+### concurrently
+
 Or you can use [concurrently](https://github.com/kimmobrunfeldt/concurrently) to run these two commands in the same tab.
 
+```bash
+$ npm install --save-dev concurrently # or -g
+```
+
+Update your npm scripts to:
+
+```
+{
+  "scripts": {
+    "electron": "NODE_ENV=development electron main.js",
+    "app": "vbuild --electron --dev --silent",
+    "all": "concurrently --kill-others \"npm run electron\" \"npm run app\""
+  }
+}
+```
 -
 
 **External modules:**
