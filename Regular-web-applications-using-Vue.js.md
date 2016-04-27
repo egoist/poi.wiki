@@ -17,7 +17,7 @@ export default {
 }
 ```
 
-### Autoperfixer
+### Autoprefixer
 
 Default autoprefixer browser list is `['> 5%', 'last 2 version', 'ie > 8']`, you can override it in `vbuild.js`:
 
