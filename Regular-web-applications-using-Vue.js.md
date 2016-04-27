@@ -9,8 +9,8 @@ We use PostCSS with [cssnext](http://cssnext.io/) plugin, feel free to add more 
 ```js
 export default {
   webpack(config, options) {
-    config.postcss = [
-      ...config.postcss,
+    config.vue.postcss = [
+      ...config.vue.postcss,
       // your plugins
     ]
   }
