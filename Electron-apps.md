@@ -60,6 +60,8 @@ Update your npm scripts to:
   }
 }
 ```
+
+Run `npm run all` to emit both.
 -
 
 **External modules:**
