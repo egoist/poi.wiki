@@ -17,6 +17,16 @@ export default {
 }
 ```
 
+### Autoperfixer
+
+Default autoprefixer browser list is `['> 5%', 'last 2 version', 'ie > 8']`, you can override it in `vbuild.js`:
+
+```js
+export default {
+  browsers: ['ie > 10']
+}
+```
+
 ## Image (png/jpg/gif/svg)
 
 We inline images whose size is smaller than 1kb, the others will be dumped into the dist directory.
