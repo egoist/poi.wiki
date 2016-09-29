@@ -33,4 +33,22 @@ We inline images whose size is smaller than 1kb, the others will be dumped into 
 
 ## ESLint
 
-~~eslint support is removed, you can handle that yourself outside the webpack build process~~
+You can lint your JS code! with `--lint` option or define it in `vbuild.js`:
+
+```js
+export default {
+  lint: true
+}
+```
+
+If you want to add some custom ESLint rules:
+
+```js
+export default {
+  eslint: {
+    rules: {semi: [2, 'always']}
+  }
+}
+```
+
+Remember, it extends the base config [eslint-config-xo-space](https://github.com/sindresorhus/eslint-config-xo-space)
