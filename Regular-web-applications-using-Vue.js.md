@@ -51,4 +51,4 @@ export default {
 }
 ```
 
-Remember, it extends the base config [eslint-config-xo-space](https://github.com/sindresorhus/eslint-config-xo-space)
+Remember, it extends the base config [eslint-config-egoist-vue](https://github.com/egoist/eslint-config-egoist-vue)
