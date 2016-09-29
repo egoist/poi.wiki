@@ -34,7 +34,7 @@ Finally:
 
 ```bash
 # tab a
-$ vbuild --dev --entry ./path/to/vue/app/entry
+$ vbuild ./path/to/vue/app/entry --dev
 
 # tab b
 $ npm install -g electron-prebuilt # if you don't have electron in your path
@@ -79,4 +79,12 @@ export default {
     }
   }
 }
+```
+
+Or use the `ExternalsPlugin` plugin:
+
+```js
+new webpack.ExternalsPlugin('commonjs2', [
+  'markdown-it-katex'
+])
 ```
