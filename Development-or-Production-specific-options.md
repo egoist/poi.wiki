@@ -7,8 +7,10 @@ export default {
     dist: 'dist-stage'
   },
   // works in build mode, dumped into `./dist-production` directory
+  // lint code in production mode
   production: {
-    dist: 'dist-production'
+    dist: 'dist-production',
+    lint: true
   }
 }
 ```
