@@ -65,7 +65,7 @@ Run `npm run all` to emit both.
 
 -
 
-**External modules:**
+**External modules:** (todo)
 
 You don't want to bundle some modules together with your app, use `externals` to exclude:
 
