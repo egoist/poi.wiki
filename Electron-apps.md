@@ -69,22 +69,10 @@ Run `npm run all` to emit both.
 
 You don't want to bundle some modules together with your app, use `externals` to exclude:
 
-vbuild.js:
+vue.config.json:
 
 ```js
-export default {
-  webpack(config) {
-    config.externals = {
-      mysql: 'commonjs mysql'
-    }
-  }
+{
+  "externals": ["codemirror"]
 }
-```
-
-Or use the `ExternalsPlugin` plugin:
-
-```js
-new webpack.ExternalsPlugin('commonjs2', [
-  'markdown-it-katex'
-])
 ```
