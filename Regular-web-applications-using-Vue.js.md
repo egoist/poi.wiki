@@ -4,26 +4,15 @@ You can you full featured ES2015+ in your app, if you need some polyfill, just `
 
 ## PostCSS
 
-We use PostCSS with [cssnext](http://cssnext.io/) plugin, feel free to add more to or override the plugins section in `vbuild.js`:
-
-```js
-export default {
-  webpack(config, options) {
-    config.vue.postcss = [
-      ...config.vue.postcss,
-      // your plugins
-    ]
-  }
-}
-```
+We use PostCSS with [cssnext](http://cssnext.io/) plugin.
 
 ### Autoprefixer
 
-Default autoprefixer browser list is `['> 5%', 'last 2 version', 'ie > 8']`, you can override it in `vbuild.js`:
+Default autoprefixer browser list is `['> 5%', 'last 2 version', 'ie > 8']`, you can override it in `vue.config.json`:
 
 ```js
-export default {
-  browsers: ['ie > 10']
+{
+  "browsers": ["ie > 10"]
 }
 ```
 
@@ -33,20 +22,20 @@ We inline images whose size is smaller than 1kb, the others will be dumped into 
 
 ## ESLint
 
-You can lint your JS code! with `--lint` option or define it in `vbuild.js`:
+You can lint your JS code! with `--lint` option or define it in `vue.config.json`:
 
 ```js
-export default {
-  lint: true
+{
+  "lint": true
 }
 ```
 
 If you want to add some custom ESLint rules:
 
 ```js
-export default {
-  eslint: {
-    rules: {semi: [2, 'always']}
+{
+  "eslint": {
+    "rules": {"semi": [2, "always"]}
   }
 }
 ```
